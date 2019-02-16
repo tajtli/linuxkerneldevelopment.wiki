@@ -28,16 +28,7 @@ CREDITS  firmware       Kbuild   MAINTAINERS  samples   usr
 
 ```sh
 user@workstation:~/linux$ cp /boot/config-$(uname -r) .config
-```
-
-```sh
 user@workstation:~/linux$ yes '' | make oldconfig
-```
-
-```sh
 user@workstation:~/linux$ make -j `getconf _NPROCESSORS_ONLN`
-```
-
-```sh
 user@workstation:~/linux$ sudo make modules_install install
 ```
