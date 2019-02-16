@@ -7,7 +7,7 @@
 ```sh
 user@workstation:~$ sudo apt-get update
 user@workstation:~$ sudo apt-get upgrade
-user@workstation:~$ sudo apt-get install git build-essential kernel-package fakeroot libncurses5-dev libssl-dev ccache
+user@workstation:~$ sudo apt-get install git build-essential linux-headers-$(uname -r) kernel-package fakeroot libncurses5-dev libssl-dev ccache
 ```
 
 ## The Linux Kernel Source
