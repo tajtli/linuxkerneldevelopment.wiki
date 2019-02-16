@@ -1,7 +1,10 @@
-# A guide to the Linux Kernel development process
+# Linux Kernel Development Process
 
-> _The purpose of "A guide to the Linux Kernel development process" is to help developers (and their managers) work with the development community with a minimum of frustration.  It is an attempt to document how this community works in a way which is accessible to those who are not intimately familiar with Linux kernel development (or, indeed, free software development in general). While there is some technical material here, this is very much a process-oriented
-discussion which does not require a deep knowledge of kernel programming to understand._ [Homepage](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/process) Based on Linux Kernel Commit ID 75b021468368288ac8fec1a86a13f5cf2229139e
+> _The Linux kernel, at over 8 million lines of code and well over 1000 contributors to each release, is one of the largest and most active free software projects in existence.  Since its humble beginning in 1991, this kernel has evolved into a best-of-breed operating system component which runs on pocket-sized digital music players, desktop PCs, the largest supercomputers in existence, and all types of systems in between.  It is a robust, efficient, and scalable solution for almost any situation._
+
+## A guide to the Linux Kernel development process
+
+> _The purpose of "A guide to the Linux Kernel development process" is to help developers (and their managers) work with the development community with a minimum of frustration.  It is an attempt to document how this community works in a way which is accessible to those who are not intimately familiar with Linux kernel development (or, indeed, free software development in general). While there is some technical material here, this is very much a process-oriented discussion which does not require a deep knowledge of kernel programming to understand._ [Homepage](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/process) Based on Linux Kernel Commit ID 75b021468368288ac8fec1a86a13f5cf2229139e
 
 Go to the Linux Kernel Source Code
 
