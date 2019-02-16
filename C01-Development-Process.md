@@ -76,11 +76,9 @@ $ git ls-files arch/powerpc | grep gpio | wc -l
 
 Extra Reading
 
-- Read how changes can influence the direction of the Linux Kernel http://marc.info/?l=linux-kernel&m=128979084506774
-- Read how delayed code changes make kernel developers angry 
-https://lkml.org/lkml/2010/11/2/147
-- Read how unprepared code submissions make Linus Torvalds mad 
-http://thread.gmane.org/gmane.linux.kernel/1114495/focus=112007
+- [How changes can influence the direction of the Linux Kernel](http://marc.info/?l=linux-kernel&m=128979084506774)
+- [How delayed code changes make kernel developers angry](https://lkml.org/lkml/2010/11/2/147)
+- [How unprepared code submissions make Linus Torvalds mad](http://thread.gmane.org/gmane.linux.kernel/1114495/focus=112007)
 
 ## Licensing
 
@@ -99,13 +97,12 @@ $ git log | grep signed-off
 
 ### The big picture
 
-> _Nobody knows when a kernel will be released, because it's released according to perceived bug status, not according to a	preconceived timeline._
+> _Nobody knows when a kernel will be released, because it's released according to perceived bug status, not according to a preconceived timeline._
 
 #### 4.x Kernel Tree
 
 - [v4.x](https://git.kernel.org/pub/linux/kernel/v4.x/)
 - [Linux Kernel's Source Management Tool](https://git-scm.com/)
-- [](http://kerneltrap.org/node/14152)
 
 #### 4.x.y -Stable Kernel Tree
 
@@ -115,8 +112,7 @@ $ git log | grep signed-off
 
 > [Linux Next](https://git.kernel.org/?p=linux/kernel/git/next/linux-next.git)
 
-- Go to mainline, the main repository of the Linux Kernel source code
-http://git.kernel.org/?p=linux/kernel/git/torvalds/linux.git
+- Go to [Mainline](http://git.kernel.org/?p=linux/kernel/git/torvalds/linux.git), the main repository of the Linux Kernel source code
 - Review section “tags”
 - What is the latest version of the Linux Kernel?
 - How many Release Candidates the Kernel has had in the last 2 cycles?
@@ -124,10 +120,8 @@ http://git.kernel.org/?p=linux/kernel/git/torvalds/linux.git
   - https://lkml.org/lkml/2011/5/23/358
   - https://lkml.org/lkml/2012/5/21/296
   - https://lkml.org/lkml/2012/1/19/418
-- Find out more about some concerns on Merge Window cycle
-http://kerneltrap.org/node/14152
-- Read Linus’ message celebrating the final release of a version
-https://lkml.org/lkml/2012/3/18/132
+- [More about some concerns on Merge Window cycle](http://kerneltrap.org/node/14152)
+- [Linus’ message celebrating the final release of a version](https://lkml.org/lkml/2012/3/18/132)
 
 ```sh
 $ git tag -l
@@ -144,7 +138,7 @@ $ git format-patch -s -1
 $ cat 0001-Linux-3.6.patch
 ```
 
-checkout version 3.5 and generate top patch where version is changed
+Checkout version 3.5 and generate top patch where version is changed
 
 ## Mailing lists
 
@@ -158,37 +152,39 @@ $ vi MAINTAINERS
 None
 
 ```sh
-$ git log | grep torvalds
-$ git log | grep Torvalds | wc -l
+$ git log | grep -i torvalds
+$ git log | grep -i torvalds | wc -l
 ```
 
 ## Other Trees
 
-> None
+> _Tbd_
 
 ### Next trees
 
-> None
+> _Tbd_
 
 ### Staging trees
 
-> None
+> _Tbd_
 
 ## Tools
 
-> None
+> _Tbd_
 
 ## Getting started with Kernel development
 
-> None
+> _Tbd_
 
 ## Early stage planning
 
 ### Early Stage Planning
-None
+
+> _Tbd_
 
 ### Early Discussion
-None
+
+> _Tbd_
 
 ### Who do you talk to?
 
@@ -196,10 +192,12 @@ $ scripts/get_maintainer.pl -f drivers/input/…
 $ git log | grep Morton
 
 ### When to post?
-None
+
+> _Tbd_
 
 ### Getting official buy-in
-None
+
+> _Tbd_
 
 ## Getting the code right
 
@@ -207,9 +205,8 @@ None
 
 ## Followthrough
 
-None
+> _Tbd_
+
 ## Advanced Topics
 
-None
-
-## Conclusion
+> _Tbd_
