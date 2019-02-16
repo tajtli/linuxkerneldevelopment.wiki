@@ -7,4 +7,4 @@
   - [Kernel Object](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C04-Build-System-Kernel-Object)
 - [Modules](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C05-Modules)
 - [Patch](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C07-Patch)
-- [Patchset](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Patchset)
+  - [Patchset](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Patchset)
