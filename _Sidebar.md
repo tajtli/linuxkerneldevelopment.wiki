@@ -1,1 +1,2 @@
 - [Home](https://github.com/cobaproject/linuxkerneldevelopment/wiki)
+- [Getting Started](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C00-Getting-Started)
