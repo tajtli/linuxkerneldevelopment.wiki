@@ -10,3 +10,34 @@ user@workstation:~$ sudo apt-get upgrade
 user@workstation:~$ sudo apt-get install git build-essential kernel-package fakeroot libncurses5-dev libssl-dev ccache
 ```
 
+## The Linux Kernel Source
+
+```sh
+user@workstation:~$ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
+```
+
+```
+user@workstation:~$ cd linux
+user@workstation:~/linux$ ls
+arch     crypto         fs       Kconfig      Makefile  scripts   virt
+block    debian         include  kernel       mm        security
+certs    Documentation  init     lib          net       sound
+COPYING  drivers        ipc      LICENSES     README    tools
+CREDITS  firmware       Kbuild   MAINTAINERS  samples   usr
+```
+
+```sh
+user@workstation:~/linux$ cp /boot/config-$(uname -r) .config
+```
+
+```sh
+user@workstation:~/linux$ yes '' | make oldconfig
+```
+
+```sh
+user@workstation:~/linux$ make -j `getconf _NPROCESSORS_ONLN`
+```
+
+```sh
+user@workstation:~/linux$ sudo make modules_install install
+```
