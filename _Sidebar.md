@@ -1,6 +1,7 @@
 - [Home](https://github.com/cobaproject/linuxkerneldevelopment/wiki)
 - [Getting Started](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C00-Getting-Started)
 - [Development Process](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C01-Development-Process)
+- [Compilation](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C03-Compilation)
 - [Build System](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C04-Build-System)
   - [Built-In](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C04-Build-System-Built-In)
   - [Kernel Object](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C04-Build-System-Kernel-Object)
