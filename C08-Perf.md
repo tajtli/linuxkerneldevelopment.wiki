@@ -6,3 +6,16 @@ Resources
 
 - [Perf](https://perf.wiki.kernel.org/index.php/Main_Page)
 - [Likely Array](https://gist.github.com/xe1gyq/6255501e7d145cc7d8dc76181da0e8d8)
+
+## Exercise 1
+
+```sh
+$ perf stat -e instructions,cycles performance/ipc/matrix_multiplication
+```
+
+```sh
+$ bash ipc.sh <>
+Instructions: 62452263
+Cycles: 12301255
+IPC: 5.07
+```
