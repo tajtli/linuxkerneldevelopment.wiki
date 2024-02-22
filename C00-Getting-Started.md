@@ -18,6 +18,7 @@ $ sudo apt-get install git build-essential linux-headers-$(uname -r) fakeroot li
 $ sudo apt-get install linux-tools-common linux-cloud-tools-generic linux-tools-generic
 $ sudo apt-get install build-essential flex bison
 $ sudo apt-get install libelf-dev libnewt-dev libdw-dev libaudit-dev libiberty-dev libunwind-dev libcap-dev libzstd-dev libnuma-dev libssl-dev python3-dev python3-setuptools binutils-dev gcc-multilib liblzma-dev
+$ sudo apt-get install perl
 ```
 
 ## The Linux Kernel Source
