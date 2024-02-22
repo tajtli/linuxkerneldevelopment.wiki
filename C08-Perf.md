@@ -5,21 +5,4 @@
 Resources
 
 - [Perf](https://perf.wiki.kernel.org/index.php/Main_Page)
-
-```sh
-$ perf stat -a > perf_output.txt
-```
-
-```sh
-$ perf record 
-$ perf record -e instructions:u,instructions:k
-```
-
-```sh
-$ git clone https://github.com/brendangregg/FlameGraph  # or download it from GitHub
-$ cd FlameGraph 
-$ perf record -F 99 -a -g -- sleep 60
-$ perf script | ./stackcollapse-perf.pl > out.perf-folded
-$ ./flamegraph.pl out.perf-folded > perf.svg
-```
-
+- [Likely Array](https://gist.github.com/xe1gyq/6255501e7d145cc7d8dc76181da0e8d8)
