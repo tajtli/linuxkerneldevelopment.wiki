@@ -15,7 +15,7 @@ $ perf stat -e instructions,cycles performance/ipc/matrix_multiplication
 ```
 
 ```sh
-$ bash ipc.sh <>
+$ bash ipc.sh <application>
 Instructions: 62452263
 Cycles: 12301255
 IPC: 5.07
