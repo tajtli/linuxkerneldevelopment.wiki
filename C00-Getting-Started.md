@@ -43,3 +43,8 @@ user@workstation:~/linux$ yes '' | make oldconfig
 user@workstation:~/linux$ make -j `getconf _NPROCESSORS_ONLN`
 user@workstation:~/linux$ sudo make modules_install install
 ```
+
+```sh
+user@workstation:~/linux$ make binrpm-pkg -j40
+user@workstation:~/linux$ make rpm-pkg -j40
+```
