@@ -7,6 +7,12 @@ Resources
 - [Perf](https://perf.wiki.kernel.org/index.php/Main_Page)
 - [Likely Array](https://gist.github.com/xe1gyq/6255501e7d145cc7d8dc76181da0e8d8)
 
+## Setup
+
+```sh
+$ sudo apt install linux-tools-common linux-cloud-tools-generic
+```
+
 ## Exercise 1
 
 ```sh
