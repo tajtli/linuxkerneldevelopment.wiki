@@ -14,7 +14,7 @@ $ cd /mnt/volume_sfo3_01
 ```sh
 user@workstation:~$ sudo apt-get update
 user@workstation:~$ sudo apt-get upgrade
-user@workstation:~$ sudo apt-get install git build-essential linux-headers-$(uname -r) fakeroot libncurses5-dev libssl-dev ccache linux-tools-common linux-cloud-tools-generic
+user@workstation:~$ sudo apt-get install git build-essential linux-headers-$(uname -r) fakeroot libncurses5-dev libssl-dev ccache linux-tools-common linux-cloud-tools-generic linux-tools-generic
 ```
 
 ## The Linux Kernel Source
