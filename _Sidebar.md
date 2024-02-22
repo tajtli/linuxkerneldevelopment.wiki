@@ -9,4 +9,5 @@
 - [Modules](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C05-Modules)
 - [Patch](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C07-Patch)
   - [Patchset](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Patchset)
+- [Perf](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Perf)
 - [RealTime Linux Collaborative Project](https://github.com/tajtli/linuxkerneldevelopment/wiki/C08-Real-Time-Linux-Collaborative-Project)
