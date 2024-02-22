@@ -11,6 +11,8 @@ $ cd /mnt/volume_sfo3_01
 
 ## Prerequisites
 
+### Ubuntu
+
 ```sh
 $ sudo apt-get update
 $ sudo apt-get upgrade
@@ -21,15 +23,24 @@ $ sudo apt-get install libelf-dev libnewt-dev libdw-dev libaudit-dev libiberty-d
 $ sudo apt-get install perl
 ```
 
+### CentOS
+
+```sh
+$ yum install perf git bc
+$ yum group install "Development Tools"
+$ yum install bc
+
+```
+
 ## The Linux Kernel Source
 
 ```sh
-user@workstation:~$ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
+$ git clone git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
 ```
 
 ```
-user@workstation:~$ cd linux
-user@workstation:~/linux$ ls
+$ cd linux
+$ ls
 arch     crypto         fs       Kconfig      Makefile  scripts   virt
 block    debian         include  kernel       mm        security
 certs    Documentation  init     lib          net       sound
@@ -38,13 +49,13 @@ CREDITS  firmware       Kbuild   MAINTAINERS  samples   usr
 ```
 
 ```sh
-user@workstation:~/linux$ cp /boot/config-$(uname -r) .config
-user@workstation:~/linux$ yes '' | make oldconfig
-user@workstation:~/linux$ make -j `getconf _NPROCESSORS_ONLN`
-user@workstation:~/linux$ sudo make modules_install install
+$ cp /boot/config-$(uname -r) .config
+$ yes '' | make oldconfig
+$ make -j `getconf _NPROCESSORS_ONLN`
+$ sudo make modules_install install
 ```
 
 ```sh
-user@workstation:~/linux$ make binrpm-pkg -j40
-user@workstation:~/linux$ make rpm-pkg -j40
+$ make binrpm-pkg -j40
+$ make rpm-pkg -j40
 ```
