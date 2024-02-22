@@ -2,6 +2,13 @@
 
 > _So, you want to learn how to become a Linux kernel developer?_ [HOWTO do Linux kernel development](https://www.kernel.org/doc/html/latest/process/howto.html)
 
+## System Under Test
+
+```sh
+$ ssh 
+$ cd /mnt/volume_sfo3_01
+```
+
 ## Prerequisites
 
 ```sh
