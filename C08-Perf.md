@@ -11,7 +11,7 @@ Resources
 ## Exercise 1
 
 ```sh
-$ perf stat -e instructions,cycles performance/ipc/matrix_multiplication
+$ perf stat -e instructions,cycles <appplication>
 ```
 
 ```sh
