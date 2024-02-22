@@ -11,6 +11,7 @@ Resources
 ## Perf Stat
 
 ```sh
+$ perf list
 $ perf stat -e instructions,cycles sleep 10
 ```
 
