@@ -8,20 +8,13 @@ Resources
 - [Perf tools support for Intel® Processor Trace](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace)
 - [Likely Array](https://gist.github.com/xe1gyq/6255501e7d145cc7d8dc76181da0e8d8)
 
-## Stat Exercise
+## Perf Stat
 
 ```sh
 $ perf stat -e instructions,cycles sleep 10
 ```
 
-```sh
-$ bash ipc.sh <application>
-Instructions: 62452263
-Cycles: 12301255
-IPC: 5.07
-```
-
-## Record Exercise
+## Perf Record
 
 ```sh
 $ perf record -F 99 -a -g -- sleep 10
