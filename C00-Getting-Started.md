@@ -12,9 +12,12 @@ $ cd /mnt/volume_sfo3_01
 ## Prerequisites
 
 ```sh
-user@workstation:~$ sudo apt-get update
-user@workstation:~$ sudo apt-get upgrade
-user@workstation:~$ sudo apt-get install git build-essential linux-headers-$(uname -r) fakeroot libncurses5-dev libssl-dev ccache linux-tools-common linux-cloud-tools-generic linux-tools-generic
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install git build-essential linux-headers-$(uname -r) fakeroot libncurses5-dev libssl-dev ccache
+$ sudo apt-get install linux-tools-common linux-cloud-tools-generic linux-tools-generic
+$ sudo apt-get install build-essential flex bison
+$ sudo apt-get install libelf-dev libnewt-dev libdw-dev libaudit-dev libiberty-dev libunwind-dev libcap-dev libzstd-dev libnuma-dev libssl-dev python3-dev python3-setuptools binutils-dev gcc-multilib liblzma-dev
 ```
 
 ## The Linux Kernel Source
