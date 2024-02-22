@@ -5,6 +5,7 @@
 Resources
 
 - [Perf](https://perf.wiki.kernel.org/index.php/Main_Page)
+- [Perf tools support for Intel® Processor Trace](https://perf.wiki.kernel.org/index.php/Perf_tools_support_for_Intel%C2%AE_Processor_Trace)
 - [Likely Array](https://gist.github.com/xe1gyq/6255501e7d145cc7d8dc76181da0e8d8)
 
 ## Exercise 1
