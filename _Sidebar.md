@@ -10,4 +10,5 @@
 - [Patch](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C07-Patch)
   - [Patchset](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Patchset)
 - [Perf](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C08-Perf)
+- [Shell Scripting](https://github.com/cobaproject/linuxkerneldevelopment/wiki/C09-Shell-Scripting)
 - [RealTime Linux Collaborative Project](https://github.com/tajtli/linuxkerneldevelopment/wiki/C08-Real-Time-Linux-Collaborative-Project)
