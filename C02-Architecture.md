@@ -2,56 +2,25 @@
 
 > The Linux kernel is an open source monolithic Unix-like computer operating system kernel. The Linux family of operating systems is based on this kernel and deployed on both traditional computer systems such as personal computers and servers, usually in the form of Linux distributions,[9] and on various embedded devices such as routers, wireless access points, PBXes, set-top boxes, FTA receivers, smart TVs, PVRs, and NAS appliances. [Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)
 
+Resources
+
 - [Anatomy of the Linux kernel](https://www.ibm.com/developerworks/library/l-linux-kernel/index.html)
-- https://www.slideshare.net/dominiquec/architecture-of-the-linux-kernel-1851975
-- https://cse.yeditepe.edu.tr/~kserdaroglu/spring2014/cse331/termproject/BOOKS/ProfessionalLinuxKernelArchitecture-WolfgangMauerer.pdf
-- http://www.informit.com/articles/article.aspx?p=389712&seqNum=3
-- https://0xax.gitbooks.io/linux-insides/content/index.html
-- Ask a Kernel Developer Lwn
+- [https://0xax.gitbooks.io/linux-insides/content/index.html](Linux Inside)
 
-- User Space
-  - User Applications
-  - GNU C Library
-    - Glibc aims to be POSIX/SUS-compatible
-    - uClibc targets embedded systems
-    - bionic written for Android
-- Kernel Space
-  - System Call Interface
-    - read()
-    - write()
-  - Kernel
-    - Architecture independent kernel code
-    - Common to all processor architectures
-  - Architecture Dependent Kernel Code
-    - Processor and Platform specific code
-    - Aka Board Support Package
+## User Space
 
-- Kernel Subsystems
-  - Inter-Process Communication Interface
-  - System Call Interface
-    - linux/kernel/
-    - linux/arch/
-  - Process Management
-    - Scheduler
-      - linux/kernel/
-      - linux/arch/
-  - Virtual File System
-    - Ext3 .. NFS .. /proc
-    - Buffer Cache
-    - Device Drivers
-    - Physical Devices
-    - linux/fs/
-  - Memory Management
-    - linux/mm/
-    - Statically, Boot Time
-    - Dinamically, Page Collector
-  - Network Stack
-    - linux/net/
-  - Arch
-    - linux/arch
-  - Device Drivers
-    - linux/drivers
-    - Types
-      - Character
-      - Block
-      - Network
+Locate the Glibc source code within the Linux source or its standalone repository. Identify key functions like malloc, printf, and fopen. Compare their implementations with their corresponding man pages.
+
+```sh
+$ git grep glibc
+```
+
+## Kernel Space
+
+1. System Call Interface: Trace the implementation of a system call like read() or write(). Start from the syscall interface and follow the path down to the actual function in the kernel.
+2. Process Management and Scheduling: Investigate the process scheduler in linux/kernel/sched.c.
+3. Look into the VFS code in linux/fs/. Choose a specific file system (e.g., Ext3) and trace how a file read operation is handled starting from the system call.
+4. Select a type of device driver (Character, Block, or Network). Find the relevant code in linux/drivers. Understand how the Linux kernel communicates with hardware, for instance, how a network packet is received and processed.
+5. Study the memory management subsystem in linux/mm/. Focus on page allocation and the swap mechanism. You can also look into how kernel handles virtual memory.
+6. Dive into linux/net/ and explore how the kernel handles TCP/IP protocols. You could trace the journey of a network packet from arrival to processing.
+7. Compare the implementation of a specific functionality, like interrupt handling, in two different architectures (e.g., x86 vs ARM) found in linux/arch/.
