@@ -17,7 +17,7 @@ $ git grep glibc
 
 ## Kernel Space
 
-1. System Call Interface: Trace the implementation of a system call like read() or write(). Start from the syscall interface and follow the path down to the actual function in the kernel.
+1. System Call Interface: Trace the implementation of a system call like `read()` or `write()`. Start from the syscall interface and follow the path down to the actual function in the kernel.
 2. Process Management and Scheduling: Investigate the process scheduler in `linux/kernel/sched.c`.
 3. Look into the VFS code in `linux/fs/`. Choose a specific file system (e.g., Ext3) and trace how a file read operation is handled starting from the system call.
 4. Select a type of device driver (Character, Block, or Network). Find the relevant code in `linux/drivers`. Understand how the Linux kernel communicates with hardware, for instance, how a network packet is received and processed.
