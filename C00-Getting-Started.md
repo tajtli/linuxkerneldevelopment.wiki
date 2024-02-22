@@ -26,10 +26,8 @@ $ sudo apt-get install perl
 ### CentOS
 
 ```sh
-$ yum install perf git bc
+$ yum install perf git bc ncurses-devel
 $ yum group install "Development Tools"
-$ yum install bc
-
 ```
 
 ## The Linux Kernel Source
