@@ -9,11 +9,8 @@
 Let's look at two modules
 
 ```sh
-user@workstation:~$ lsmod | grep button
-button                 16384  1 i915
-user@workstation:~$ lsmod | grep pcspkr
+$ lsmod | grep pcspkr
 pcspkr                 16384  0
-user@workstation:~$ 
 ```
 
 __Challenge__
@@ -28,13 +25,13 @@ Find out where button and pcspkr are under:
 Make a "helloworld" directory
 
 ```sh
-user@workstation:~$ mkdir helloworld
+$ mkdir helloworld
 ```
 
 Create helloworld.c file under our helloworld directory and add the C code below, this is a simple Hello World Kernel Module
 
 ```sh
-user@workstation:~/helloworld$ helloworld.c
+$ helloworld.c
 ```
 
 ```sh
@@ -67,7 +64,7 @@ module_exit(module_exit_function);
 Create the Makefile under helloworld directory and add the code below
 
 ```sh
-user@workstation:~/helloworld$ nano Makefile
+$ nano Makefile
 obj-m += helloworld.o
 
 all:
@@ -79,15 +76,14 @@ clean:
 ## Hello World Module Compilation
 
 ```
-user@workstation:~/helloworld$ ls
+$ ls
 helloworld.c  Makefile
-user@workstation:~/helloworld$  
 ```
 
 Now compile your Hello World Module
 
 ```sh
-user@workstation:~/helloworld$ make
+$ make
 make -C /lib/modules/4.12.0-kali2-amd64/build M=/home/user/helloworld modules
 make[1]: Entering directory '/usr/src/linux-headers-4.12.0-kali2-amd64'
   CC [M]  /home/user/helloworld/helloworld.o
@@ -96,41 +92,39 @@ make[1]: Entering directory '/usr/src/linux-headers-4.12.0-kali2-amd64'
   CC      /home/user/helloworld/helloworld.mod.o
   LD [M]  /home/user/helloworld/helloworld.ko
 make[1]: Leaving directory '/usr/src/linux-headers-4.12.0-kali2-amd64'
-user@workstation:~/helloworld$ 
 ```
 
 ## Hello World Module Files
 
 ```sh
-user@workstation:~/helloworld$ ls
+$ ls
 helloworld.c  helloworld.ko  helloworld.mod.c  helloworld.mod.o  helloworld.o  Makefile  modules.order	Module.symvers
-user@workstation:~/helloworld$ 
 ```
 
 ```sh
-user@workstation:~/helloworld$ modinfo helloworld.ko
+$ modinfo helloworld.ko
 ```
 
 ```sh
-user@workstation:~/helloworld$ insmod helloworld.ko
+$ insmod helloworld.ko
 ```
 
 ```sh
-user@workstation:~/helloworld$ dmesg
+$ dmesg
 ```
 
 ```sh
-user@workstation:~/helloworld$ lsmod
+$ lsmod
 ```
 
 ```sh
-user@workstation:~/helloworld$ cat /proc/modules
+$ cat /proc/modules
 ```
 
 ```sh
-user@workstation:~/helloworld$ rmmod helloworld
+$ rmmod helloworld
 ```
 
 ```sh
-user@workstation:~/helloworld$ dmesg
+$ dmesg
 ```
