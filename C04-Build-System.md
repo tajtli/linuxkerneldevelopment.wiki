@@ -12,13 +12,14 @@ Please read the "Kbuild: the Linux Kernel Build System" carefully, you will unde
 Make a "helloworld" directory under drivers
 
 ```sh
-user@workstation:~/linux$ mkdir drivers/helloworld
+$ cd ~/linux
+$ mkdir drivers/helloworld
 ```
 
 Create helloworld.c file under our helloworld directory and add the C code below, this is a simple Hello World Kernel Module
 
 ```sh
-user@workstation:~/linux$ nano drivers/helloworld/helloworld.c
+$ nano drivers/helloworld/helloworld.c
 ```
 
 ```sh
@@ -51,7 +52,7 @@ module_exit(module_exit_function);
 Create the Kconfig file under helloworld directory and add the code below, make sure indentation is correct
 
 ```sh
-user@workstation:~/linux$ nano drivers/helloworld/Kconfig
+$ nano drivers/helloworld/Kconfig
 menu "Hello Module Kernel Support"
 
 config HELLO_WORLD
@@ -67,7 +68,7 @@ endmenu
 Create the Makefile under helloworld directory and add the code below
 
 ```sh
-user@workstation:~/linux$ nano drivers/helloworld/Makefile
+$ nano drivers/helloworld/Makefile
 obj-$(CONFIG_HELLO_WORLD)               += helloworld.o
 ```
 
@@ -78,7 +79,7 @@ obj-$(CONFIG_HELLO_WORLD)               += helloworld.o
 Modify Kconfig under drivers directory and add the line with helloworld
 
 ```sh
-user@workstation:~/linux$ nano drivers/Kconfig
+$ nano drivers/Kconfig
 menu "Device Drivers"
 
 source "drivers/helloworld/Kconfig"
@@ -108,7 +109,7 @@ obj-y                           += bus/
 ```
 
 ```sh
-user@workstation:~/linux$ git status
+$ git status
 On branch master
 Your branch is up-to-date with 'origin/master'.
 Changes not staged for commit:
@@ -124,7 +125,6 @@ Untracked files:
 	drivers/helloworld/
 
 no changes added to commit (use "git add" and/or "git commit -a")
-user@workstation:~/linux$ 
 ```
 
 ## Hello World Menuconfig
@@ -132,7 +132,7 @@ user@workstation:~/linux$
 We are ready to view our Hello World Module under menuconfig
 
 ```sh
-user@workstation:~/linux$ make menuconfig
+$ make menuconfig
 ```
 
 Go to its location under  
