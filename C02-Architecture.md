@@ -6,6 +6,7 @@ Resources
 
 - [Anatomy of the Linux kernel](https://www.ibm.com/developerworks/library/l-linux-kernel/index.html)
 - [Linux Inside](https://0xax.gitbooks.io/linux-insides/content/index.html)
+- [Linux Kernel Map](https://makelinux.github.io/kernel/map/)
 
 ## User Space
 
