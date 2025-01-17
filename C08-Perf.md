@@ -19,6 +19,7 @@ $ perf stat -e instructions,cycles sleep 10
 
 ```sh
 $ perf record -F 99 -a -g -- sleep 10
+$ perf report
 ```
 
 ## Flame Graph
