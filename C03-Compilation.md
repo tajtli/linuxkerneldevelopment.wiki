@@ -65,7 +65,7 @@ $ ls /boot/config-$(uname -r)
 ```
 
 ```sh
-$ file 
+$ file /boot/config-5.14.0-325.el9.x86_64
 /boot/config-5.14.0-325.el9.x86_64: Linux make config build file, ASCII text
 ```
 
